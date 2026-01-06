@@ -12,18 +12,17 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 $(call inherit-product, device/xiaomi/sapphire/device.mk)
 
 # Inherit some common Lineage stuff.
-$(call inherit-product, vendor/infinity/config/common_full_phone.mk)
+$(call inherit-product, vendor/mica/config/common_full_phone.mk)
 
 PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
 
 # Build flags
-INFINITY_BUILD_TYPE := OFFICIAL
-INFINITY_MAINTAINER := "Liekoo"
+MICA_MAINTAINER := "Nicoo"
 TARGET_HAS_UDFPS := true
 WITH_GAPPS := true
 TARGET_BOOT_ANIMATION_RES := 1080
 
-PRODUCT_NAME := infinity_sapphire
+PRODUCT_NAME := mica_sapphire
 PRODUCT_DEVICE := sapphire
 PRODUCT_MANUFACTURER := Xiaomi
 PRODUCT_BRAND := Redmi
